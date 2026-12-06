@@ -44,7 +44,7 @@ jobs:
     strategy:
       matrix:
         # build and publish in parallel: windows/amd64, windows/386, windows/arm
-        goarch: [amd64, 386, arm]
+        goarch: [amd64, 386, arm64]
     steps:
       - uses: actions/checkout@v4
       - uses: wangyoucao577/go-release-action@v1
